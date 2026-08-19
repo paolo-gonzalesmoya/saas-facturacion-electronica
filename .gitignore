@@ -1,0 +1,33 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Digital certificates and private keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+certificates/
+storage/certificates/
+
+# Generated billing artifacts
+storage/app/
+storage/logs/
+*.xml
+*.cdr
+
+# Dependencies and build output
+node_modules/
+vendor/
+.next/
+out/
+dist/
+coverage/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
